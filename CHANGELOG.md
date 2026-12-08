@@ -1,5 +1,8 @@
 # Battery Status Change Log
 
+## 2.13 (2026/12/09)
+* upgrade the [Oshi](https://github.com/oshi/oshi) dependency (7.8.0 -> 7.8.2), used to get battery information.
+
 ## 2.12 (2026/11/26)
 * upgrade the [Oshi](https://github.com/oshi/oshi) dependency (7.4.4 -> 7.8.0), used to get battery information.
 
